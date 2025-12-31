@@ -6,7 +6,7 @@ Learn more about me on [my website](https://michaeldemar.co) and read more about
 
 ## What I'm up to 🧰
 
-- Working at Notion on the [Collections team](https://notion.so/help/intro-to-databases)
+- Working at Notion on the Product Infrastructure team
 - Writing about computer science and my life on my [blog](https://michaeldemar.co/blog) and creating content on [YouTube](https://youtube.com/@michaelfromyeg)
 
 ## What I've done 📚
@@ -19,6 +19,7 @@ Learn more about me on [my website](https://michaeldemar.co) and read more about
 - Interned at Samsung Electronics, where I worked on [Samsung Knox](https://samsungknox.com)
 - Studied abroad at the National University of Singapore, where I took classes on information theory and database implementation (...and travelled South East Asia!)
 - Graduated from The University of British Columbia with a B.Sc. in Computer Science (and a minor in Data Science)
+- Worked at Notion on the [Collections team](https://notion.so/help/intro-to-databases)
 
 ## Where I'm headed 🚂
 
@@ -29,4 +30,4 @@ Learn more about me on [my website](https://michaeldemar.co) and read more about
 
 ## Get in touch
 
-Feel free to reach out on [LinkedIn](https://linkedin.com/in/michaelfromyeg) or via e-mail (mdemar01@student.ubc.ca). Always looking to make new friends and group up on side projects!
+Feel free to reach out on [LinkedIn](https://linkedin.com/in/michaelfromyeg) or via e-mail (michaelfromyeg [at] gmail [dot] com). Always happy to meet new people.
